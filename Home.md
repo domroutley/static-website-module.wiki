@@ -1,1 +1,28 @@
-Welcome to the static-website-module wiki!
+## Requirements
+
+| Name | Version |
+|------|---------|
+| terraform | >= 0.13 |
+| azurerm | 2.37.0 |
+
+## Providers
+
+| Name | Version |
+|------|---------|
+| azurerm | 2.37.0 |
+
+## Inputs
+
+| Name | Description | Type | Default | Required |
+|------|-------------|------|---------|:--------:|
+| cdn\_location | Location for the CDN profile and endpoint. | `string` | `"West Europe"` | no |
+| endpoint | CDN endpoint name (XX.azureedge.net) | `any` | n/a | yes |
+| location | Location for the resource group and storage account. | `string` | `"UK South"` | no |
+| storage\_account\_name | The name of the storage account, must be globaly unique | `any` | n/a | yes |
+
+## Outputs
+
+| Name | Description |
+|------|-------------|
+| endpoint\_web\_url | n/a |
+| storage\_account\_web\_url | n/a |
