@@ -15,6 +15,7 @@
 
 | Name | Description | Type | Default | Required |
 |------|-------------|------|---------|:--------:|
+| cache\_expiration\_time | How long the CDN endpoint will cache pages for. | `string` | `"00:00:10"` | no |
 | cdn\_location | Location for the CDN profile and endpoint. | `string` | `"West Europe"` | no |
 | endpoint | CDN endpoint name (XX.azureedge.net) | `any` | n/a | yes |
 | location | Location for the resource group and storage account. | `string` | `"UK South"` | no |
