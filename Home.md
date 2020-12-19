@@ -28,4 +28,5 @@
 | Name | Description |
 |------|-------------|
 | endpoint\_web\_url | n/a |
+| storage\_account\_name | n/a |
 | storage\_account\_web\_url | n/a |
