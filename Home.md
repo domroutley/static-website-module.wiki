@@ -18,7 +18,9 @@
 | cdn\_location | Location for the CDN profile and endpoint. | `string` | `"West Europe"` | no |
 | endpoint | CDN endpoint name (XX.azureedge.net) | `any` | n/a | yes |
 | location | Location for the resource group and storage account. | `string` | `"UK South"` | no |
-| storage\_account\_name | The name of the storage account, must be globaly unique | `any` | n/a | yes |
+| resource\_group\_name | The name of the resource group to store all resources in. | `string` | `"website-rg"` | no |
+| sa\_replication\_type | The storage account replication type. Valid values are: LRS, ZRS, GRS, RA-GRS | `string` | `"LRS"` | no |
+| storage\_account\_name | The name of the storage account, must be globaly unique. | `any` | n/a | yes |
 
 ## Outputs
 
