@@ -2,14 +2,14 @@
 
 | Name | Version |
 |------|---------|
-| terraform | >= 0.13 |
-| azurerm | 2.37.0 |
+| terraform | ~> 1.0.0 |
+| azurerm | 2.68.0 |
 
 ## Providers
 
 | Name | Version |
 |------|---------|
-| azurerm | 2.37.0 |
+| azurerm | 2.68.0 |
 
 ## Inputs
 
